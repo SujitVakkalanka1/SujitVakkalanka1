@@ -9,9 +9,9 @@ I'm interested in how intelligent systems work beyond the notebook — from lear
 | Project | Focus |
 | --- | --- |
 | [dbserve — GPU Inference Server](https://github.com/SujitVakkalanka1/DLAC-Project-) | Dynamic batching, GPU-accelerated inference, throughput–latency benchmarking |
-| [Hybrid Search Engine](https://github.com/SujitVakkalanka1/KLH-CSIT-AIDS-2026-27-Team25-Hybrid-BM25-and-Dense-Retrieval-for-Technical-Support-Search) | BM25, semantic retrieval, reciprocal rank fusion, and search evaluation |
-| [ClauseGuard AI](https://github.com/SujitVakkalanka1/ClauseGuard-AI) | AI-assisted contract analysis, risk assessment, and document redlining |
-| [Inter-Process Chat Application](https://github.com/SujitVakkalanka1/Inter-Process-Chat-Application-Using-IPC) | C, Linux, POSIX named pipes, and inter-process communication |
+| [DeployPulse — Cloud Infrastructure & CI/CD](https://github.com/SujitVakkalanka1/Cloud-Infrastructure-Project) | CI/CD workflow simulation, deployment monitoring, autoscaling decisions, and rollback logic |
+| [Talent Engine — Algorithmic Résumé–Job Matching](https://github.com/SujitVakkalanka1/DSA---3-Project) | Pure Java, dynamic programming, Hungarian assignment, network flow, and explainable matching |
+| [Society Management Portal](https://github.com/SujitVakkalanka1/Batch_7_DBSE-DBD_Project) | Full-stack React/FastAPI platform with MongoDB, JWT authentication, and resource booking |
 
 ## Technical focus
 
