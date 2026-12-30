@@ -10,8 +10,8 @@ I'm interested in how intelligent systems work beyond the notebook — from lear
 | --- | --- |
 | [dbserve — GPU Inference Server](https://github.com/SujitVakkalanka1/DLAC-Project-) | Dynamic batching, GPU-accelerated inference, throughput–latency benchmarking |
 | [DeployPulse — Cloud Infrastructure & CI/CD](https://github.com/SujitVakkalanka1/Cloud-Infrastructure-Project) | CI/CD workflow simulation, deployment monitoring, autoscaling decisions, and rollback logic |
-| [Talent Engine — Algorithmic Résumé–Job Matching](https://github.com/SujitVakkalanka1/DSA---3-Project) | Pure Java, dynamic programming, Hungarian assignment, network flow, and explainable matching |
-| [Society Management Portal](https://github.com/SujitVakkalanka1/Batch_7_DBSE-DBD_Project) | Full-stack React/FastAPI platform with MongoDB, JWT authentication, and resource booking |
+| [Urban Traffic Congestion Prediction](https://github.com/SujitVakkalanka1/Urban-Traffic-Congestion-Prediction-Using-CNN-LSTM-Hybrid-Deep-Learning-ML-Project) | CNN–LSTM hybrid deep learning for urban traffic congestion forecasting |
+| [Interactive 3D Developer Portfolio](https://github.com/SujitVakkalanka1/sujit-portfolio) | React, Three.js, GLSL shaders, and scroll-driven interactive web experiences |
 
 ## Technical focus
 
